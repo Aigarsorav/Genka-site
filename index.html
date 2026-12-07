@@ -25,7 +25,7 @@ a{color:inherit;text-decoration:none}
 .hero .sun{position:absolute;right:6%;top:-140px;width:460px;height:460px;border-radius:50%;background:var(--gold);opacity:.85}
 .hero .in{position:relative;max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.15fr 1fr;gap:30px;align-items:center}
 .hero .leg{font-family:Oswald,'Arial Narrow',sans-serif;font-weight:700;font-size:clamp(34px,5vw,60px);line-height:1;letter-spacing:-1px;color:var(--ink)}
-.hero .leg small{display:block;font-size:clamp(16px,2.2vw,26px);letter-spacing:0;margin-top:6px;color:var(--red)}
+.hero .leg small{display:block;font-size:clamp(16px,2.2vw,26px);letter-spacing:0;margin-top:16px;line-height:1.2;color:var(--red)}
 .hero .tag{font-family:'Permanent Marker',cursive;color:var(--red);font-size:clamp(18px,2.6vw,30px);transform:rotate(-3deg);display:inline-block}
 .hero h1{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:.88;font-size:clamp(56px,11vw,150px);text-transform:uppercase;margin:8px 0}
 .hero h1 span{display:block}
@@ -50,7 +50,7 @@ a{color:inherit;text-decoration:none}
   <div class="star s1">&#9733;</div><div class="star s2">&#9733;</div><div class="star s3">&#10022;</div>
   <div class="in">
     <div>
-      <div class="leg">Legendaarne <span style="color:var(--red)">&times;</span> Genka.ee<small data-t="heroLeg"></small></div>
+      <div class="leg"><span data-t="heroTop"></span><small data-t="heroLeg"></small></div>
       <div class="tag" data-t="heroTag"></div>
       <h1><span class="a">Muchos</span><span class="b">Pantalones</span></h1>
       <div class="sub">Kalamaja Kauboi</div>
@@ -211,6 +211,7 @@ var LINKS={spotify:"",youtube:"",instagram:""};
 var IMG={hero:"img/hero.jpg",cover:"img/cover.jpg",c1:"img/cowboy1.jpg",c2:"img/cowboy2.jpg",c3:"img/cowboy3.jpg",c4:"img/cowboy4.jpg",coins:"img/coins.jpg",shades:"img/shades.jpg",rock1:"img/rock1.jpg",rock2:"img/rock2.jpg",f1:"img/falls1.jpg",f2:"img/falls2.jpg",climb:"img/climb.jpg",dig:"img/dig.jpg"};
 var L='et';
 var TX={
+heroTop:{et:"Legendaarne veebileht genka.ee",en:"Legendaarne website genka.ee"},
 heroLeg:{et:"Uus album, Genka.ee uus Legendaarne artist Muchos Pantalones",en:"New album, Genka.ee's new Legendary artist Muchos Pantalones"},
 heroTag:{et:"singel Viimane Karjamaa 11. detsembril, album 19. detsembril!",en:"single Viimane Karjamaa on December 11, album on December 19!"},
 ctaRel:{et:"Vaata reliise",en:"See releases"},ctaShop:{et:"Osta merchi",en:"Shop merch"},ctaVid:{et:"Vaata videot",en:"Watch video"},
